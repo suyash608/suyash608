@@ -45,7 +45,7 @@ I enjoy learning new technologies, solving problems, and turning concepts into p
 
 ### 🤝 Connect With Me
 
-- **LinkedIn:** [Suyash Gupta](https://www.linkedin.com/in/suyash-gupta/)
+- **LinkedIn:** [Suyash Gupta](https://www.linkedin.com/in/suyash-gupta02/)
 - **GitHub:** [@suyash608](https://github.com/suyash608)
 - **Email:** suyashgupta399@gmail.com
 
